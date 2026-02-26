@@ -1,0 +1,6 @@
+Test,Comparison,Statistic,p-value,p (Bonferroni),Effect Size,Interpretation
+Friedman (omnibus),Coffee vs Movies vs Kanban,chi2=70.4615,5.01e-16,-,W=0.7659,***
+Wilcoxon signed-rank,Coffee vs Movies,W=3.0,4.28e-09,1.28e-08,d=-3.025 (large),***
+Wilcoxon signed-rank,Coffee vs Kanban,W=66.0,5.52e-07,1.66e-06,d=-1.447 (large),***
+Wilcoxon signed-rank,Movies vs Kanban,W=36.0,3.54e-08,1.06e-07,d=1.888 (large),***
+Spearman correlation,WCS vs NASA_overall,rho=1.0000,0.0000,-,rho=1.0000,***

@@ -1,0 +1,8 @@
+,Mean,Median,Std,Min,Max
+Kanban_TestedTasksCount,1.89,1.0,2.22,0,13
+Kanban_Mental,26.52,30.0,13.03,0,60
+Kanban_Physical,26.3,30.0,13.23,0,60
+Kanban_Temporal,24.13,20.0,15.43,0,70
+Kanban_Performance,23.7,20.0,21.74,0,100
+Kanban_Effort,28.26,30.0,12.88,0,60
+Kanban_Frustration,22.61,20.0,12.37,0,40

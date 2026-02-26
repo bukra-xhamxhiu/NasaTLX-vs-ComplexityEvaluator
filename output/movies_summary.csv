@@ -1,0 +1,7 @@
+,Mean,Median,Std,Min,Max
+Movies_Mental,55.0,60.0,21.58,0,100
+Movies_Physical,60.87,60.0,19.98,10,100
+Movies_Temporal,51.3,50.0,22.96,0,100
+Movies_Performance,49.78,50.0,26.62,0,100
+Movies_Effort,57.17,60.0,21.87,10,100
+Movies_Frustration,63.26,65.0,24.59,0,100
